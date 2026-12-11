@@ -42,6 +42,14 @@ Box · Gaussian · Median · Bilateral
 
 [View Notebook](notebooks/image_filtering.ipynb)
 
+## Histogram Equalization
+
+Global Histogram Equalization · CLAHE
+
+![Histogram Equalization](assets/histogram_equalization.png)
+
+[View Notebook](notebooks/histogram_equalization.ipynb)
+
 ## Technologies
 
 Python · NumPy · OpenCV · Matplotlib · Jupyter
